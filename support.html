@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Duplicate Photo Cleaner</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #2D2A26;
+            background: #F4F3EE;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 16px;
+            padding: 48px 40px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+        .app-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #E8E5DF;
+        }
+        .app-icon {
+            width: 56px; height: 56px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, #C15F3C, #D4785A);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 28px; color: #fff;
+            flex-shrink: 0;
+        }
+        .app-info h1 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #2D2A26;
+            line-height: 1.3;
+        }
+        .app-info p {
+            font-size: 14px;
+            color: #8A8580;
+            margin: 0;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 36px;
+            margin-bottom: 16px;
+            color: #2D2A26;
+        }
+        p, li {
+            font-size: 16px;
+            color: #4A4641;
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+        li { margin-bottom: 8px; }
+        a { color: #C15F3C; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .card {
+            background: #F8F7F3;
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 16px 0;
+        }
+        .card-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #2D2A26;
+            margin-bottom: 8px;
+        }
+        .card p { font-size: 15px; margin-bottom: 0; }
+        .link-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .link-list li {
+            margin-bottom: 0;
+        }
+        .link-list a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 20px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 500;
+            color: #2D2A26;
+            transition: background 0.15s;
+        }
+        .link-list a:hover {
+            background: #F0EDE6;
+            text-decoration: none;
+        }
+        .link-list .icon {
+            font-size: 20px;
+            width: 28px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .faq-item {
+            margin-bottom: 20px;
+        }
+        .faq-q {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2D2A26;
+            margin-bottom: 6px;
+        }
+        .faq-a {
+            font-size: 15px;
+            color: #4A4641;
+            margin: 0;
+        }
+        .email-btn {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 10px 24px;
+            border-radius: 10px;
+            background: #C15F3C;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: opacity 0.15s;
+        }
+        .email-btn:hover { opacity: 0.85; text-decoration: none; }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #E8E5DF;
+            font-size: 14px;
+            color: #B1ADA1;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="app-header">
+            <div class="app-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    <line x1="8" y1="11" x2="14" y2="11"/>
+                </svg>
+            </div>
+            <div class="app-info">
+                <h1>Duplicate Photo Cleaner</h1>
+                <p>Support & Help Center</p>
+            </div>
+        </div>
+
+        <h2>Quick Links</h2>
+        <ul class="link-list">
+            <li>
+                <a href="privacy.html">
+                    <span class="icon">&#x1F512;</span>
+                    Privacy Policy
+                </a>
+            </li>
+            <li>
+                <a href="terms.html">
+                    <span class="icon">&#x1F4DC;</span>
+                    Terms of Use
+                </a>
+            </li>
+        </ul>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <p class="faq-q">How does Duplicate Photo Cleaner find duplicates?</p>
+            <p class="faq-a">The app uses perceptual hashing to compare photos visually. It identifies duplicates and similar photos even if they have different file sizes or formats. All analysis happens on your device.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">Is my photo data safe?</p>
+            <p class="faq-a">Yes. 100% of the photo analysis is performed locally on your device. No photos or personal data are ever uploaded to any server.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">What happens when I delete photos?</p>
+            <p class="faq-a">Deleted photos are moved to your device's "Recently Deleted" album, where they remain for 30 days before being permanently removed. You can recover them at any time during this period.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">How do I restore my purchase?</p>
+            <p class="faq-a">Open the app, go to Settings, and tap "Upgrade to Premium". Then tap "Restore Purchase" at the bottom of the paywall screen. Your lifetime purchase will be restored automatically.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">I was charged but the premium features are not unlocked.</p>
+            <p class="faq-a">Try tapping "Restore Purchase" in the paywall or Settings page. If the issue persists, please contact us with your Apple receipt and we will resolve it promptly.</p>
+        </div>
+
+        <div class="faq-item">
+            <p class="faq-q">Does the app work offline?</p>
+            <p class="faq-a">Yes. The app does not require an internet connection. All features work entirely offline.</p>
+        </div>
+
+        <h2>Contact Us</h2>
+        <p>If you need further assistance, have feedback, or encounter any issues, please don't hesitate to reach out:</p>
+        <a href="mailto:huangxiaohao7023@icloud.com" class="email-btn">huangxiaohao7023@icloud.com</a>
+        <p style="font-size:14px; color:#8A8580; margin-top:12px;">We typically respond within 24 hours.</p>
+
+        <div class="footer">
+            <p>&copy; 2026 Duplicate Photo Cleaner. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
